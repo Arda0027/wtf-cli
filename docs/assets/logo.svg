@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160" role="img" aria-label="WTF-CLI Logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="160" rx="18" fill="url(#bg)"/>
+  <rect x="2" y="2" width="636" height="156" rx="16" fill="none" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="2"/>
+  <circle cx="34" cy="26" r="6" fill="#ef4444"/>
+  <circle cx="54" cy="26" r="6" fill="#f59e0b"/>
+  <circle cx="74" cy="26" r="6" fill="#22c55e"/>
+  <text x="48" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="54" font-weight="800" fill="url(#accent)">&gt;_ WTF-CLI</text>
+  <text x="52" y="132" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="500" fill="#cbd5e1">Your terminal broke. WTF knows why.</text>
+  <rect x="468" y="54" width="136" height="32" rx="8" fill="#0ea5e9" fill-opacity="0.18" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="536" y="75" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#7dd3fc">LOCAL-FIRST AI</text>
+  <rect x="468" y="96" width="136" height="32" rx="8" fill="#22c55e" fill-opacity="0.15" stroke="#22c55e" stroke-opacity="0.5"/>
+  <text x="536" y="117" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" font-weight="700" fill="#86efac">PRIVACY SHIELD</text>
+</svg>

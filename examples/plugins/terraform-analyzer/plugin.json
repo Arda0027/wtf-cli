@@ -1,0 +1,16 @@
+{
+  "id": "terraform-analyzer",
+  "name": "Terraform Error Analyzer",
+  "version": "1.0.0",
+  "protocol_version": "wtf-plugin/v1",
+  "min_cli_version": "1.0.0",
+  "description": "Deterministic analyzer for Terraform state lock, provider init, and auth errors.",
+  "author": "WTF-CLI Contributors",
+  "command": "go",
+  "args": ["run", "."],
+  "permissions": [
+    "read_sanitized_input",
+    "suggest_commands"
+  ],
+  "ecosystems": ["terraform", "hcl"]
+}
